@@ -1,18 +1,18 @@
 # Gabriel Stoltemberg
 
-Desenvolvo para o desktop Linux, principalmente com Wayland, QML e Rust. Meus projetos vão de distribuição e gerenciamento de apps a execução de kernels e ferramentas de IA auto-hospedadas.
+I build for the Linux desktop, primarily with Wayland, QML, and Rust. My projects span Linux distributions, app management, kernel hosting, and self-hosted AI tools.
 
-## Projetos em destaque
+## Featured projects
 
-| Projeto | O que você encontra |
+| Project | What it does |
 | --- | --- |
-| **[Link OS](https://github.com/Personed/Link-OS)** | Uma distribuição Arch Linux para desktop e jogos, com Hyprland, Caelestia e um [painel público de evolução](https://personed.github.io/Link-OS/). |
-| **[Unify](https://github.com/Personed/Unify)** | Inventário local e gerenciamento de aplicativos Linux, com CLI em Rust e interface GTK4. |
-| **[liXNU](https://github.com/Personed/liXNU)** | Pesquisa sobre execução do XNU dentro do Linux. Hospedagem direta em ARM64 e desenvolvimento experimental em x86_64. |
-| **[Persona](https://github.com/Personed/Persona)** | Assistentes de IA auto-hospedados com memória, ferramentas e ambientes de trabalho próprios. |
+| **[Link OS](https://github.com/Personed/Link-OS)** | An Arch Linux distribution for desktop and gaming, with Hyprland, Caelestia, and a [public progress dashboard](https://personed.github.io/Link-OS/). |
+| **[Unify](https://github.com/Personed/Unify)** | A local Linux app inventory and manager with a Rust CLI and a GTK4 interface. |
+| **[liXNU](https://github.com/Personed/liXNU)** | Research on running XNU inside Linux, with direct ARM64 hosting and an experimental x86_64 port. |
+| **[Praxis](https://github.com/Personed/Praxis)** | A desktop workspace for AI-assisted development with agents, a code editor, a terminal, a browser, and Git. |
 
-## Contribuições e forks
+## Contributions and forks
 
-Mantenho versões de trabalho de [Aurelia](https://github.com/Personed/Aurelia), [Orca](https://github.com/Personed/orca) e [T3 Code](https://github.com/Personed/t3code). Os READMEs indicam o projeto de origem e como testar cada checkout.
+I maintain working forks of [Aurelia](https://github.com/Personed/Aurelia), [Orca](https://github.com/Personed/orca), and [T3 Code](https://github.com/Personed/t3code). Each README credits the upstream project and shows how to work with the fork.
 
-[Todos os repositórios](https://github.com/Personed?tab=repositories)
+[View all repositories](https://github.com/Personed?tab=repositories)
